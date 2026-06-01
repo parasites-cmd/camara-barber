@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia Elite</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    padding:20px;
+    background:#000;
+    text-align:center;
+}
+
+.hero{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:700px;
+}
+
+.btn{
+    margin-top:30px;
+    padding:15px 30px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h2>Barbearia Elite</h2>
+</header>
+
+<section class="hero">
+    <h1>Bem-vindo à Barbearia Elite</h1>
+    <p>
+        Cortes modernos, atendimento profissional e o melhor cuidado para o seu visual.
+    </p>
+
+    <a href="precos.html" class="btn">Ver Preços</a>
+</section>
+
+<footer>
+    © 2026 Barbearia Elite
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preços - Barbearia Elite</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    max-width:800px;
+    margin:50px auto;
+    padding:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+th{
+    background:gold;
+    color:black;
+}
+
+th,td{
+    padding:15px;
+    border:1px solid #ddd;
+    text-align:left;
+}
+
+.voltar{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:black;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Tabela de Preços</h1>
+</header>
+
+<div class="container">
+
+<table>
+<tr>
+<th>Serviço</th>
+<th>Preço</th>
+</tr>
+
+<tr>
+<td>Corte Clássico</td>
+<td>9€</td>
+</tr>
+
+<tr>
+<td>Corte Degradê</td>
+<td>11€</td>
+</tr>
+
+<tr>
+<td>Barba</td>
+<td>5€</td>
+</tr>
+
+<tr>
+<td>Sobrancelha</td>
+<td>2€</td>
+</tr>
+
+</table>
+
+<a href="index.html" class="voltar">Voltar ao Início</a>
+
+</div>
+
+</body>
+</html>
